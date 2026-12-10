@@ -14,12 +14,12 @@
     <xi:include href="./frontmatter.ptx" />
    
     <xi:include href="./sections/welcome.ptx"/>
-    <xi:include href="./sections/faculty.ptx"/>
+<!--    <xi:include href="./sections/faculty.ptx"/>
     <xi:include href="./sections/major-reqs.ptx"/>
     <xi:include href="./sections/minor-reqs.ptx"/>
     <xi:include href="./sections/careers.ptx"/>
     <xi:include href="./sections/campus-jobs.ptx"/>
-    <xi:include href="./sections/clubs.ptx"/>
+    <xi:include href="./sections/clubs.ptx"/>-->
     <!--<xi:include href="./sections/volume-assignment.ptx"/>-->
     
   </article>
