@@ -145,19 +145,19 @@
     <!-- override defaults.  Ex:<css theme="denver"/>          -->
     <!-- See also                                              -->
     <!-- https://pretextbook.org/doc/guide/html/publication-file-online.html#online-style-options -->
-    <css shell="ignore">
+<!--    <css shell="ignore">
       <style>
         /* Widens the main content area */
         #pretext-content {
             max-width: 1200px; /* Default is often narrower, around 800px */
         }
       </style>
-    </css>
-<!--    <css
+    </css>-->
+    <css
         theme="custom"
         entry-point="./css/theme-framingham.scss"
         provide-dark-mode="yes"
-    />-->
+    />
 
     <!-- Search can be default or none, or you can use a Google-cx number to use google's search
     feature (but then variant should be set to none to avoid conflict) -->
